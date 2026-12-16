@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09090c">
+  <meta name="description" content="SAN DREAM FIRE — فريق يهتم بالتوعية بالأمن السيبراني والتقنية والحماية الرقمية.">
+  <title>SAN DREAM FIRE | Cyber Security Team</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap');
+    :root{--bg:#08090c;--panel:#111217;--red:#f12b3d;--red2:#a80e22;--muted:#a7a7b1;--line:rgba(255,255,255,.09)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#f7f7fa;font-family:'Cairo',Arial,sans-serif;line-height:1.8}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    .nav{position:sticky;top:0;z-index:10;background:rgba(8,9,12,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .navin{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:900;letter-spacing:1px;font-size:21px}.brand b{color:var(--red)}
+    .links{display:flex;gap:24px;color:#d0d0d6;font-size:14px}.links a:hover{color:#ff5361}.menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:9px;padding:7px 11px;font:inherit}
+    .hero{position:relative;overflow:hidden;min-height:650px;display:grid;align-items:center;border-bottom:1px solid var(--line);background:radial-gradient(ellipse at 75% 45%,rgba(175,14,36,.22),transparent 42%),linear-gradient(135deg,#09090c 20%,#100b10 100%)}
+    .hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(to bottom,black,transparent 90%)}
+    .glow{position:absolute;width:380px;height:380px;border:1px solid rgba(241,43,61,.22);border-radius:50%;left:8%;top:18%;box-shadow:0 0 90px rgba(241,43,61,.12),inset 0 0 70px rgba(241,43,61,.08)}.glow:before,.glow:after{content:"";position:absolute;border:1px solid rgba(241,43,61,.2);border-radius:50%;inset:35px}.glow:after{inset:78px}
+    .hero-content{position:relative;z-index:1;padding:90px 0;max-width:700px}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:#ff6672;border:1px solid rgba(241,43,61,.35);background:rgba(241,43,61,.07);padding:6px 14px;border-radius:30px;font-size:12px;letter-spacing:1px}
+    .dot{width:7px;height:7px;background:var(--red);border-radius:50%;box-shadow:0 0 12px var(--red)}h1{font-size:clamp(42px,8vw,86px);line-height:1.12;margin:24px 0 12px;font-weight:900;direction:ltr;text-align:right;letter-spacing:-2px}h1 span{color:var(--red);text-shadow:0 0 35px rgba(241,43,61,.25)}
+    .suben{direction:ltr;text-align:right;color:#c7c5cd;font-size:clamp(13px,2vw,17px);letter-spacing:3px}.intro{color:#b8b8c2;max-width:590px;margin:25px 0 30px;font-size:16px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap}.btn{padding:11px 22px;border-radius:8px;font-weight:700;font-size:14px;border:1px solid var(--red);background:var(--red);color:white;transition:.2s}.btn:hover{transform:translateY(-2px);box-shadow:0 8px 28px #f12b3d44}.btn.alt{background:transparent;border-color:#45434b;color:#eee}
+    section{padding:88px 0}.section-tag{color:#ff5361;font-size:12px;letter-spacing:2px;font-weight:800}.heading{font-size:clamp(27px,4vw,40px);margin:8px 0 12px;font-weight:900}.lead{color:var(--muted);max-width:690px;margin:0 0 34px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:linear-gradient(145deg,#14151b,#0e0f14);border:1px solid var(--line);border-radius:14px;padding:25px;min-height:205px;transition:.25s}.card:hover{border-color:#8e1c2b;transform:translateY(-4px)}.ico{width:43px;height:43px;display:grid;place-items:center;border-radius:11px;background:#351019;color:#ff5361;font-size:20px;margin-bottom:15px}.card h3{margin:0 0 8px;font-size:18px}.card p{color:var(--muted);font-size:14px;margin:0}
+    .about{background:#0d0e13;border-block:1px solid var(--line)}.aboutbox{display:grid;grid-template-columns:1.2fr .8fr;gap:45px;align-items:center}.terminal{background:#08090c;border:1px solid #3a1b22;border-radius:14px;padding:20px;direction:ltr;text-align:left;box-shadow:0 20px 70px #0008}.termhead{display:flex;gap:6px;border-bottom:1px solid var(--line);padding-bottom:13px;margin-bottom:15px}.termhead i{width:8px;height:8px;border-radius:50%;background:#e84a58}.terminal code{font:13px/2.1 ui-monospace,monospace;color:#d5d5df}.terminal .red{color:#ff5361}.terminal .green{color:#80d6a1}
+    .values{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:24px}.value{border-right:2px solid var(--red);padding:7px 13px;background:#14151b}.value strong{display:block;font-size:14px}.value small{color:var(--muted)}
+    .contact{text-align:center}.contact .lead{margin-inline:auto}.contactbox{display:inline-flex;gap:12px;align-items:center;border:1px solid var(--line);background:var(--panel);padding:16px 22px;border-radius:12px;color:#ddd}
+    footer{border-top:1px solid var(--line);padding:25px 0;color:#858590;font-size:12px}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.foot b{color:#ff5361}
+    @media(max-width:760px){.links{display:none;position:absolute;top:76px;right:0;left:0;background:#0c0d12;padding:18px 4%;flex-direction:column;gap:12px;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.hero{min-height:590px}.glow{width:260px;height:260px;left:-90px;top:28%}.grid{grid-template-columns:1fr}.aboutbox{grid-template-columns:1fr}.values{grid-template-columns:1fr 1fr}section{padding:65px 0}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
+</head>
+<body>
+  <header class="nav"><div class="wrap navin">
+    <a class="brand" href="#home"><b>SAN</b> / DREAM FIRE</a>
+    <button class="menu" id="menu" aria-label="فتح القائمة">☰</button>
+    <nav class="links" id="links"><a href="#home">الرئيسية</a><a href="#about">من نحن</a><a href="#fields">مجالاتنا</a><a href="#values">مبادئنا</a><a href="#contact">تواصل معنا</a></nav>
+  </div></header>
+  <main>
+    <section class="hero" id="home"><div class="glow"></div><div class="wrap"><div class="hero-content">
+      <div class="eyebrow"><span class="dot"></span> IRAQ · CYBER AWARENESS TEAM</div>
+      <h1><span>SAN</span> DREAM<br>FIRE</h1><div class="suben">CYBER SECURITY TEAM</div>
+      <p class="intro">نبني وعياً رقمياً أقوى، ونشارك المعرفة في مجال الأمن السيبراني والتقنية. المعرفة خط الدفاع الأول في العالم الرقمي.</p>
+      <div class="actions"><a class="btn" href="#about">اكتشف الفريق</a><a class="btn alt" href="#fields">استكشف مجالاتنا</a></div>
+    </div></div></section>
+    <section id="about"><div class="wrap aboutbox"><div><div class="section-tag">WHO WE ARE</div><h2 class="heading">من نحن؟</h2><p class="lead">SAN DREAM FIRE فريق مهتم بالأمن السيبراني والتقنية، يركز على نشر الوعي الرقمي وتقديم محتوى تعليمي يساعد الأفراد على فهم المخاطر الإلكترونية وحماية بياناتهم.</p><p class="lead">نؤمن أن التعلم المسؤول، واحترام الخصوصية، والاستخدام الآمن للتقنية هي أساس مجتمع رقمي أفضل.</p></div>
+      <div class="terminal"><div class="termhead"><i></i><i></i><i></i></div><code><span class="red">san@dream-fire</span>:~$ whoami<br><span class="green">Cyber awareness team</span><br><span class="red">san@dream-fire</span>:~$ mission<br>Learn · Protect · Share<br><span class="red">san@dream-fire</span>:~$ status<br><span class="green">Building a safer digital world_</span></code></div>
+    </div></section>
+    <section id="fields" class="about"><div class="wrap"><div class="section-tag">WHAT WE DO</div><h2 class="heading">مجالاتنا</h2><p class="lead">محتوى ومبادرات تقنية ضمن إطار تعليمي وأخلاقي.</p>
+      <div class="grid">
+        <article class="card"><div class="ico">⌁</div><h3>التوعية السيبرانية</h3><p>التعرّف على التهديدات الرقمية وأساليب الوقاية منها بطريقة مبسطة.</p></article>
+        <article class="card"><div class="ico">◇</div><h3>الحماية الرقمية</h3><p>نصائح لحماية الحسابات وكلمات المرور والبيانات الشخصية.</p></article>
+        <article class="card"><div class="ico">⌘</div><h3>التقنية والابتكار</h3><p>استكشاف الأدوات والتقنيات الحديثة وتطوير المهارات الرقمية.</p></article>
+      </div>
+    </div></section>
+    <section id="values"><div class="wrap"><div class="section-tag">OUR PRINCIPLES</div><h2 class="heading">مبادئنا</h2><p class="lead">قوة المعرفة تقترن دائماً بالمسؤولية.</p>
+      <div class="values"><div class="value"><strong>الأخلاق أولاً</strong><small>استخدام المعرفة بشكل مسؤول.</small></div><div class="value"><strong>احترام الخصوصية</strong><small>حماية بيانات الآخرين وحقوقهم.</small></div><div class="value"><strong>التعلم المستمر</strong><small>التطوير ومواكبة عالم التقنية.</small></div><div class="value"><strong>مشاركة المعرفة</strong><small>نشر الوعي لبناء مجتمع أكثر أماناً.</small></div></div>
+    </div></section>
+    <section id="contact" class="contact about"><div class="wrap"><div class="section-tag">GET IN TOUCH</div><h2 class="heading">تواصل معنا</h2><p class="lead">تابع تحديثات الفريق أو تواصل معنا عبر قنواتنا الرسمية.</p><div class="contactbox">✉️ <span>أضف بريد الفريق أو حساب التواصل هنا</span></div></div></section>
+  </main>
+  <footer><div class="wrap foot"><span>© <span id="year"></span> <b>SAN DREAM FIRE</b>. جميع الحقوق محفوظة.</span><span>Built for awareness · Iraq 🇮🇶</span></div></footer>
+  <script>const menu=document.getElementById('menu'),links=document.getElementById('links');menu.addEventListener('click',()=>links.classList.toggle('open'));links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
